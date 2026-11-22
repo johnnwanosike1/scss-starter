@@ -1,0 +1,19 @@
+{
+  "name": "scss-starter",
+  "version": "1.0.0",
+  "description": "Basic SCSS + HTML starter",
+  "private": true,
+  "scripts": {
+    "build:css": "sass --style=compressed --no-source-map src/scss/main.scss dist/css/main.css",
+    "watch:css": "sass --watch src/scss/main.scss dist/css/main.css",
+    "copy:html": "node -e \"require('fs').mkdirSync('dist',{recursive:true});require('fs').copyFileSync('src/index.html','dist/index.html')\"",
+    "build": "npm run build:css && npm run copy:html",
+    "serve": "browser-sync start --server dist --files \"dist/**/*\" --no-notify",
+    "start": "npm run build && npm-run-all --parallel watch:css serve"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.2",
+    "npm-run-all": "^4.1.5",
+    "sass": "^1.77.0"
+  }
+}
