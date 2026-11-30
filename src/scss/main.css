@@ -1,0 +1,187 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: #1f2937;
+  background: #f9fafb;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.header {
+  padding: 1rem 0;
+}
+.header__title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 2rem;
+  margin: 2rem 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.6rem 1.2rem;
+  background: #4f46e5;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+.btn:hover {
+  background: #4338ca;
+}
+
+.header {
+  position: relative;
+  background-color: transparent;
+}
+
+#hero_main_home {
+  height: 700px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  z-index: -1;
+}
+#hero_main_home img {
+  position: absolute;
+  top: 0;
+  z-index: -1;
+  width: 100%;
+  right: 0;
+}
+#hero_main_home::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  background-color: black;
+  opacity: 0.5;
+  z-index: 1;
+}
+#hero_main_home .menu_grid {
+  z-index: 10;
+  position: relative;
+}
+#hero_main_home .hero {
+  width: 100%;
+  height: 100%;
+}
+
+.menu_grid {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.menu_grid .menu_holder .menu_nav {
+  display: flex;
+}
+.menu_grid .menu_holder .menu_nav .menut_item {
+  list-style: none;
+  display: inline-flex;
+  padding: 5px 10px;
+}
+.menu_grid .menu_holder .menu_nav .menut_item a {
+  text-decoration: none;
+  color: white;
+}
+.menu_grid .menu_holder .menu_nav .menut_item a:hover {
+  color: #ddd;
+}
+.menu_grid .signup_btn {
+  background-color: white;
+  padding: 10px 50px;
+  border-radius: 30%;
+}
+.menu_grid .signup_btn:hover {
+  background-color: antiquewhite;
+  transition: ease;
+  animation-duration: 10s;
+}
+.menu_grid .signup_btn a {
+  text-decoration: none;
+  color: black;
+}
+
+.code {
+  background-color: #ffffff;
+}
+.code .codebook {
+  position: relative;
+  padding: 70px 70px;
+}
+.code .codebook h2 {
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: #e61174;
+}
+.code .codebook img {
+  position: relative;
+  width: 100%;
+}
+
+.text {
+  background-color: #f3eded;
+}
+.text .codetext {
+  padding: 70px;
+}
+.text .codetext .text2 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+.text .codetext .text2 h2 {
+  font-size: 24px;
+  color: #e61174;
+}
+.text .codetext .text2 p {
+  font-size: 18px;
+  color: #000000;
+}
+.text .codetext img {
+  width: 100%;
+  height: 400px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+  display: block;
+}
+.text .codetext .itemscontainer {
+  display: flex;
+  margin-top: 20px;
+  border: 3px solid #606573;
+}
+.text .codetext .itemscontainer .item1 {
+  flex: 1;
+  color: #000000;
+  text-align: justify;
+  border-right: 3px solid #606573;
+  padding: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+.text .codetext .itemscontainer .item1:last-child {
+  border-right: none;
+}
+.text .codetext .itemscontainer span {
+  color: #e61174;
+  font-size: 15px;
+}/*# sourceMappingURL=main.css.map */

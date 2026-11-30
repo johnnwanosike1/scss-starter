@@ -1,52 +1,77 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SCSS Starter</title>
+    <link rel="stylesheet" href="dist/css/main.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>SCSS Starter</title>
-  <link rel="stylesheet" href="dist/css/main.css" />
-</head>
+  <body>
+    <main>
+      <div id="hero_main_home">
+        <header class="header">
+          <div class="container">
+            <div class="menu_grid">
+              <div class="logo">Logo</div>
 
-<body>
-
-
-  <main>
-    <div id="hero_main_home">
-   
-      <header class="header">
-        <div class="container">
-          <div class="menu_grid">
-            <div>Logo</div>
-
-            <div class="menu_holder">
-              <ul class="menu_nav">
-                <li class="menut_item"><a href="#">Product</a></li>
-                <li class="menut_item"><a href="#">Solutions</a></li>
-                <li class="menut_item"><a href="#">Pricing</a></li>
-                <li class="menut_item"><a href="#">Customers</a></li>
-                <li class="menut_item"><a href="#">Resources</a></li>
-              </ul>
+              <div class="menu_holder">
+                <ul class="menu_nav">
+                  <li class="menut_item"><a href="#">Product</a></li>
+                  <li class="menut_item"><a href="#">Solutions</a></li>
+                  <li class="menut_item"><a href="#">Pricing</a></li>
+                  <li class="menut_item"><a href="#">Customers</a></li>
+                  <li class="menut_item"><a href="#">Resources</a></li>
+                </ul>
+              </div>
+              <div class="signup_btn">
+                <a href="#">Signup</a>
+              </div>
             </div>
-            <div class="signup_btn">
-              <a href="#">Signup</a>
+          </div>
+          <img
+            src="imgs/smiling-woman-with-brown-hair-indoors-2026-09-24-08-48-36-utc.png"
+          />
+        </header>
+
+        <div class="hero container">
+          <div class="nice">This Hero is nice</div>
+        </div>
+      </div>
+
+      <section class="code">
+        <div class="codebook">
+          <h2>what the hero does</h2>
+          <img src="imgs/meeting.png" />
+        </div>
+      </section>
+
+      <section class="text">
+        <div class="codetext">
+          <div class="text2">
+            <h2>Heroes meeting</h2>
+            <p>
+              Join our community of heroes <br />
+              networking and collaborative opportunities.
+            </p>
+          </div>
+          <img src="imgs/colleagues.png" />
+          <div class="itemscontainer">
+            <div class="item1">
+              Item 1 <span><br />payout batches into the next run </span>
+            </div>
+            <div class="item1">
+              Item 2<span><br />payout batches into the next run </span>
+            </div>
+            <div class="item1">
+              Item 3<span><br />payout batches into the next run </span>
+            </div>
+            <div class="item1">
+              Item 4<span><br />payout batches into the next run </span>
             </div>
           </div>
         </div>
-           <img src="imgs/smiling-woman-with-brown-hair-indoors-2026-09-24-08-48-36-utc.png"/>
-      </header>
-      
-      <div class="hero container">
-        <div>This Hero is nice</div>
-      </div>
-    </div>
-
-    <!-- <section class="card">
-        <h2>Hello, Sass!</h2>
-        <p>Edit <code>src/scss</code> and the page rebuilds automatically.</p>
-        <a class="btn" href="#">Get started</a>
-      </section> -->
-  </main>
-</body>
-
+      </section>
+    </main>
+  </body>
 </html>
